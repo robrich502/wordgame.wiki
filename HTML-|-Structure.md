@@ -27,46 +27,35 @@
     
     <body>
     
-      <h1>Sub_Section</h1>
+      <h1>HTML5</h1>
       <h2>Structure</h2>
       <div id="lists">
-            <ul>
-                <li><a href="#">Header</a>
-                    <ul>
-                        <li>Git_Task1: Create best practice header, see example.</li>
-                        <li>Git_Task2: </li> 
-                        <li>Git_Task3: </li> 
-                        <li>Git_Task4: </li> 
-                    </ul>
-                </li>
-
-
-                <li><a href="#">Navigation</a>
-                    <ul>
-                        <li>Git_Task1: Create best practice Navigation, see example.</li>
-                        <li>Git_Task2: </li> 
-                        <li>Git_Task3: </li> 
-                        <li>Git_Task4: </li> 
-                    </ul>
-                </li>
-
-               <li><a href="#">Body</a>
-                    <ul>
-                        <li>Git_Task1: Create best practice body, see example.</li>
-                        <li>Git_Task2: </li> 
-                        <li>Git_Task3: </li> 
-                        <li>Git_Task4: </li> 
-                    </ul>
-                </li>
-               <li><a href="#">Footer</a>
-                    <ul>
-                        <li>Git_Task1: Create best practice footer, see example.</li>
-                        <li>Git_Task2: </li> 
-                        <li>Git_Task3: </li> 
-                        <li>Git_Task4: </li> 
-                    </ul>
-                </li>
-            </ul>
+             <ul>
+    <li><a href="#"></a>
+        <ul>
+              <li>Git_Issue: Create best practice, see example.</li>
+              <li>Git_Enhancement: </li> 
+              <li>Git_Task1: </li> 
+              <li>Git_Task2: </li> 
+         </ul>
+     </li>
+     <li><a href="#"></a>
+        <ul>
+              <li>Git_Issue: Create best practice, see example.</li>
+              <li>Git_Enhancement: </li> 
+              <li>Git_Task1: </li> 
+              <li>Git_Task2: </li> 
+         </ul>
+     </li>
+     <li><a href="#"></a>
+        <ul>
+              <li>Git_Issue: Create best practice, see example.</li>
+              <li>Git_Enhancement: </li> 
+              <li>Git_Task1: </li> 
+              <li>Git_Task2: </li> 
+         </ul>
+     </li>
+</ul>
     </div>  
     
     

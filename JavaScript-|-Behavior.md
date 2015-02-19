@@ -38,11 +38,11 @@
                 </li>
 
 
-                <li><a href="#">Basic CSS Foundations</a>
+                <li><a href="#">Basic</a>
                     <ul>
-                        <li>Git_Task1_add: Create Reset and or Normalize .css</li>
-                        <li>Git_Task2_add: Consistency for all webpages in WordGame  </li> 
-                        <li>Git_Task1_current: Style index.html and add some graphics #10 </li> 
+                        <li>Git_Task1_add: </li>
+                        <li>Git_Task2_add: </li> 
+                        <li>Git_Task1_current: </li> 
                         <li>Git_Task4: </li> 
                     </ul>
                 </li>

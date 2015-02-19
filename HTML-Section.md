@@ -33,7 +33,7 @@
             <ul>
                 <li><a href="#">Header</a>
                     <ul>
-                        <li>Git_Task1: Create best practice "<header>", see example.</li>
+                        <li>Git_Task1: Create best practice header, see example.</li>
                         <li>Git_Task2: </li> 
                         <li>Git_Task3: </li> 
                         <li>Git_Task4: </li> 

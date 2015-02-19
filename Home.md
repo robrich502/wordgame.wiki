@@ -17,7 +17,7 @@
         <h1>Purpose and Intent</h1>
         <h2>Guide to Word Game</h2>
         <p>The purpose of this project is to create a breakdown of the Word Game project into meaningful sections, to aid in learning.</p>
-        <p>The intent of this project is to integrate participates learning skills in HTML, CSS and JavaScript that will create the "big" picture of Web Development, in Correlation with the Word Game Project.</p>  
+        <p>The intent of this project is to integrate participates learning skills in HTML, CSS and JavaScript that will create the "big" picture of Front-End Web Development, in Correlation with the Word Game Project.</p>  
         <p>There are 4 pages in this Guide. Index, HTML, CSS, and JavaScript; each page will have its own purpose and intent.</p>
         <p>Example: each participant will choose desire skill and select link to that page.  participant will choose what git issue to work on and view learning aids and or links. There is a comment section on each page for participants dialogue that will aid teacher | mentor in giving feedback. </p>
      

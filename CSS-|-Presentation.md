@@ -13,8 +13,8 @@
         <h2>HTML | CSS | JavaScript</h2>
         <nav>
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="h.html">HTML</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">HTML</a></li>
                 <li><a href="#">CSS</a></li>
                 <li><a href="#">JavaScript</a></li>
             </ul>
@@ -38,11 +38,11 @@
                 </li>
 
 
-                <li><a href="#">Git Issue Basic CSS</a>
+                <li><a href="#">Git Basic CSS</a>
                     <ul>
-                        <li>Git_Task1:Create Reset and or Normalize .css</li>
-                        <li>Git_Task2:style index.html and add some graphics #10 </li> 
-                        <li>Git_Task3:  </li> 
+                        <li>Git_Task1_add: Create Reset and or Normalize .css</li>
+                        <li>Git_Task2_add: Consistency for all webpages in WordGame  </li> 
+                        <li>Git_Task1_current: Style index.html and add some graphics #10 </li> 
                         <li>Git_Task4: </li> 
                     </ul>
                 </li>

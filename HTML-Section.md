@@ -33,37 +33,37 @@
             <ul>
                 <li><a href="#">Header</a>
                     <ul>
-                        <li>Task1: Create best practice header, see example.</li>
-                        <li>Task2: </li> 
-                        <li>Task3: </li> 
-                        <li>Task3: </li> 
+                        <li>Git_Task1: Create best practice "<header>", see example.</li>
+                        <li>Git_Task2: </li> 
+                        <li>Git_Task3: </li> 
+                        <li>Git_Task4: </li> 
                     </ul>
                 </li>
 
 
                 <li><a href="#">Navigation</a>
                     <ul>
-                        <li>Task1: Create best practice header, see example.</li>
-                        <li>Task2: </li> 
-                        <li>Task3: </li> 
-                        <li>Task3: </li> 
+                        <li>Git_Task1: Create best practice Navigation, see example.</li>
+                        <li>Git_Task2: </li> 
+                        <li>Git_Task3: </li> 
+                        <li>Git_Task4: </li> 
                     </ul>
                 </li>
 
                <li><a href="#">Body</a>
                     <ul>
-                        <li>Task1: Create best practice header, see example.</li>
-                        <li>Task2: </li> 
-                        <li>Task3: </li> 
-                        <li>Task3: </li> 
+                        <li>Git_Task1: Create best practice body, see example.</li>
+                        <li>Git_Task2: </li> 
+                        <li>Git_Task3: </li> 
+                        <li>Git_Task4: </li> 
                     </ul>
                 </li>
                <li><a href="#">Footer</a>
                     <ul>
-                        <li>Task1: Create best practice header, see example.</li>
-                        <li>Task2: </li> 
-                        <li>Task3: </li> 
-                        <li>Task3: </li> 
+                        <li>Git_Task1: Create best practice footer, see example.</li>
+                        <li>Git_Task2: </li> 
+                        <li>Git_Task3: </li> 
+                        <li>Git_Task4: </li> 
                     </ul>
                 </li>
             </ul>

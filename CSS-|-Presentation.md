@@ -15,8 +15,8 @@
     
     <body>
     
-      <h1>Sub_Section</h1>
-      <h2>Structure</h2>
+      <h1>CSS</h1>
+      <h2>Presentation</h2>
       <div id="lists">
              <ul>
     <li><a href="#"></a>

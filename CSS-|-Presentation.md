@@ -12,7 +12,7 @@
 <div class="wrapper">
     <header>
         <h1>Word Game Development Guide</h1>
-        <h2>Break Down Project Scopes</h2>
+        <h2>Break Down Project Scopes</h2> 
         <h2>HTML | CSS | JavaScript</h2>
         <nav>
             <ul>
@@ -44,7 +44,7 @@
                 <li><a href="#">Git Issue Basic CSS</a>
                     <ul>
                         <li>Git_Task1:Create Reset and or Normalize .css</li>
-                        <li>Git_Task2:   </li> 
+                        <li>Git_Task2:style index.html and add some graphics #10 </li> 
                         <li>Git_Task3:  </li> 
                         <li>Git_Task4: </li> 
                     </ul>

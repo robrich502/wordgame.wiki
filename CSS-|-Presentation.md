@@ -27,43 +27,32 @@
       <h1>Sub_Section</h1>
       <h2>Structure</h2>
       <div id="lists">
-            <ul>
-                <li><a href="#">Responsive Design</a>
-                    <ul>
-                        <li>Git_Task1: Create best practice, see example.</li>
-                        <li>Git_Task2: Media Queries </li> 
-                        <li>Git_Task3: Percentages</li> 
-                        <li>Git_Task4: Meta Tags | View Port </li> 
-                    </ul>
-                </li>
-
-
-                <li><a href="#">Basic CSS Foundations</a>
-                    <ul>
-                        <li>Git_Task1_add: Create Reset and or Normalize .css</li>
-                        <li>Git_Task2_add: Consistency for all webpages in WordGame  </li> 
-                        <li>Git_Task1_current: Style index.html and add some graphics #10 </li> 
-                        <li>Git_Task4: </li> 
-                    </ul>
-                </li>
-
-               <li><a href="#"></a>
-                    <ul>
-                        <li>Git_Task1: </li>
-                        <li>Git_Task2: </li> 
-                        <li>Git_Task3: </li> 
-                        <li>Git_Task4: </li> 
-                    </ul>
-                </li>
-               <li><a href="#"></a>
-                    <ul>
-                        <li>Git_Task1: Create best practice, see example.</li>
-                        <li>Git_Task2: </li> 
-                        <li>Git_Task3: </li> 
-                        <li>Git_Task4: </li> 
-                    </ul>
-                </li>
-            </ul>
+             <ul>
+    <li><a href="#"></a>
+        <ul>
+              <li>Git_Issue: Create best practice, see example.</li>
+              <li>Git_Enhancement: </li> 
+              <li>Git_Task1: </li> 
+              <li>Git_Task2: </li> 
+         </ul>
+     </li>
+     <li><a href="#"></a>
+        <ul>
+              <li>Git_Issue: Create best practice, see example.</li>
+              <li>Git_Enhancement: </li> 
+              <li>Git_Task1: </li> 
+              <li>Git_Task2: </li> 
+         </ul>
+     </li>
+     <li><a href="#"></a>
+        <ul>
+              <li>Git_Issue: Create best practice, see example.</li>
+              <li>Git_Enhancement: </li> 
+              <li>Git_Task1: </li> 
+              <li>Git_Task2: </li> 
+         </ul>
+     </li>
+</ul>
     </div>  
     
     

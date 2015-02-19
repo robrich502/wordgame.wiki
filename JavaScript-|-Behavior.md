@@ -11,16 +11,7 @@
         <h1>Word Game Development Guide</h1>
         <h2>Break Down Project Scopes</h2> 
         <h2>HTML | CSS | JavaScript</h2>
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">HTML</a></li>
-                <li><a href="#">CSS</a></li>
-                <li><a href="#">JavaScript</a></li>
-            </ul>
-        </nav>
-    
-   </header>
+     </header>
     
     <body>
     

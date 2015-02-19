@@ -4,7 +4,7 @@
         <title>Word-Game | Web Development</title>  
         <link rel="stylesheet" href="reset.css">
         <link rel="stylesheet" href="normalize.css">
-        <link rel="stylesheet" href="c.css">
+        <link rel="stylesheet" href="style.css">
     </head>
 <div class="wrapper">
     <header>
@@ -31,14 +31,14 @@
                 <li><a href="#">Responsive Design</a>
                     <ul>
                         <li>Git_Task1: Create best practice, see example.</li>
-                        <li>Git_Task2: </li> 
-                        <li>Git_Task3: </li> 
-                        <li>Git_Task4: </li> 
+                        <li>Git_Task2: Media Queries </li> 
+                        <li>Git_Task3: Percentages</li> 
+                        <li>Git_Task4: Meta Tags | View Port </li> 
                     </ul>
                 </li>
 
 
-                <li><a href="#">Git Basic CSS</a>
+                <li><a href="#">Basic CSS Foundations</a>
                     <ul>
                         <li>Git_Task1_add: Create Reset and or Normalize .css</li>
                         <li>Git_Task2_add: Consistency for all webpages in WordGame  </li> 
@@ -55,7 +55,7 @@
                         <li>Git_Task4: </li> 
                     </ul>
                 </li>
-               <li><a href="#">Footer</a>
+               <li><a href="#"></a>
                     <ul>
                         <li>Git_Task1: Create best practice, see example.</li>
                         <li>Git_Task2: </li> 
